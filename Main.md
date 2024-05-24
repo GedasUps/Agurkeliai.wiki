@@ -19,7 +19,7 @@ Pakartotinai spaudžiant ant naujo smeigtuko atsiras langas, kuriame galima pal
 ![Screenshot_20240524-111615](https://github.com/GedasUps/Agurkeliai/assets/83981291/04062eb8-5f35-4733-b471-e9d92e269bd0) 
 
 Programa neleidžia rankiniu būdu vartotojui pakeisti šiame lange savo vardo - tai turi būti atliekama "profile" lange ir tik tada vartotojo vardas ir šiame lange pasikeis.
-![Screenshot_20240524-111928](https://github.com/GedasUps/Agurkeliai/assets/83981291/4464f828-bbe5-4183-9474-5d4638fea285)
+![](https://photos.google.com/share/AF1QipM5Yl-9Z492OuILwtfuhMVLxNdWc0WfOuJu3Qp758VDmugHe0RA-VryPRn6m4Q4HA/photo/AF1QipNeKkMGRCVV889uRbfsaE-K8S3Mlb0j-jARxQQ-?key=Q0t3aHR0T1Y0MEhVZWRjN3R0LUFCcHZKVUZRWU93)
 
 Pakartotinai paleidus programą šie smeigtukai ant žemėlapio atsiras automatiškai, o ant jų paspaudus bus galima pamatyti ankščiau paliktą komentarą.
 ![Uploading Screenshot_20240524-111945.png…]()
