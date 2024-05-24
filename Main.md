@@ -21,14 +21,14 @@ Pakartotinai spaudžiant ant naujo smeigtuko atsiras langas, kuriame galima pal
 
 <img width="216" alt="Screenshot_20240524-111615" src="https://github.com/GedasUps/Agurkeliai/assets/04062eb8-5f35-4733-b471-e9d92e269bd0">
 Programa neleidžia rankiniu būdu vartotojui pakeisti šiame lange savo vardo - tai turi būti atliekama "profile" lange ir tik tada vartotojo vardas ir šiame lange pasikeis.
-![](https://photos.google.com/share/AF1QipM5Yl-9Z492OuILwtfuhMVLxNdWc0WfOuJu3Qp758VDmugHe0RA-VryPRn6m4Q4HA/photo/AF1QipNeKkMGRCVV889uRbfsaE-K8S3Mlb0j-jARxQQ-?key=Q0t3aHR0T1Y0MEhVZWRjN3R0LUFCcHZKVUZRWU93)
+<img width="216" alt="Screenshot_20240524-113139" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/3a0c6950-06cd-4d13-a50b-9bfda6fbe570">
 
 Pakartotinai paleidus programą šie smeigtukai ant žemėlapio atsiras automatiškai, o ant jų paspaudus bus galima pamatyti ankščiau paliktą komentarą.
 <img width="216" alt="Screenshot_20240524-111928" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/e98450d3-af77-4e8f-844b-884c1ac87d80">
 
 Kadangi smeigtukų gali "prisigeneruoti" labai daug, vartotojui bus rodomi tik aktualiausi t.y. nutolę nuo vartotojo lokacijos ne didesniu, kaip 20 km. spinduliu.
 Taipogi visus savo sukurtus komentarus / smeigtukus vartotojas gali pamatyti "profile" lange, kur kiekvienas smeigtukas turi laiko žyma, jūsų vardą ("username") ir problemos aprašą. Šiame lange vartotojas gali pakeisti ir savo telefono numerį, el. pašto adresą, vartotojo vardą bei vartotojo nuotrauką/paveikslėlį.
-![Screenshot_20240524-113139](https://github.com/GedasUps/Agurkeliai/assets/83981291/36fbebff-2778-4834-b91b-ebfbd62ba5e5)
+<img width="216" alt="Screenshot_20240524-113139" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/36fbebff-2778-4834-b91b-ebfbd62ba5e5">
 
 Jeigu vartotojas nuspręstu pamatyti visų aktualių smeigtukų sąrašą 20 km. spinduliu, tai galėtų padaryti nuėjęs į "reviews" sekcija/langą. Jame jis turėtų išvysti tokią pat informaciją, kaip ir "profile" lange apie smeigtukus.Deja ši sekcija iki šiol nėra išbaigta.
-![share_514863413060996028](https://github.com/GedasUps/Agurkeliai/assets/83981291/e0c2187b-9189-4f2f-af80-c1812a36f01c)
+<img width="216" alt="share_514863413060996028" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/e0c2187b-9189-4f2f-af80-c1812a36f01c">
