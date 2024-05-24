@@ -20,6 +20,7 @@ Programa veikia gana intuityviai, pagrinde visi veiksmai atliekami žemėlapio -
 Pakartotinai spaudžiant ant naujo smeigtuko atsiras langas, kuriame galima palikti komentarą. Šie smeigtukai ir bus naudojimai susieti specifiniai vietovei su vartotojo komentaru.
 
 <img width="216" alt="Screenshot_20240524-111615" src="https://github.com/GedasUps/Agurkeliai/assets/04062eb8-5f35-4733-b471-e9d92e269bd0">
+
 Programa neleidžia rankiniu būdu vartotojui pakeisti šiame lange savo vardo - tai turi būti atliekama "profile" lange ir tik tada vartotojo vardas ir šiame lange pasikeis.
 
 <img width="216" alt="Screenshot_20240524-111615" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/37b5d5ac-44af-4274-ba49-3fdfa6cc2bde">
