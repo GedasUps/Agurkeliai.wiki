@@ -10,7 +10,7 @@ Sukurti mobiliąją aplikaciją, kuri naudotojui suteiktų galimybę realiu laik
 
 ### Naudotojo dokumentacija
 Programa veikia gana intuityviai, pagrinde visi veiksmai atliekami žemėlapio - "Map" lange. Būtent šis langas ir yra atidaromas iš kart paleidus programą.
-![Screenshot_20240524-111552](https://github.com/GedasUps/Agurkeliai/assets/83981291/863c2a12-90bb-4bc2-a464-87754bba415c)
+<img width="147" alt="Screenshot_20240524-111552" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/d4157c7b-6373-43f4-936c-1b0e9b3d7077">
 
 Šis langas - "Google maps" žemėlapis, kuriuo galima naudotis beveik taip pat, kaip ir populiariąją "Google Maps" programa, tačiau skirtumas toks, jog mūsų aplikacija pritaikyta ne navigacijai, o vietovių atsiliepimams ir įvertinimams rašyti, paliekant ant žemėlapio "smeigtuką".
 ![Screenshot_20240524-111606](https://github.com/GedasUps/Agurkeliai/assets/83981291/ba0c25a8-d6f3-4ef8-8094-31956ab41a42)
