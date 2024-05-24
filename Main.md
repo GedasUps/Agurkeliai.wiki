@@ -10,10 +10,13 @@ Sukurti mobiliąją aplikaciją, kuri naudotojui suteiktų galimybę realiu laik
 
 ### Naudotojo dokumentacija
 Programa veikia gana intuityviai, pagrinde visi veiksmai atliekami žemėlapio - "Map" lange. Būtent šis langas ir yra atidaromas iš kart paleidus programą.
-<img width="216" alt="Screenshot_20240524-111552" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/1577ba80-be61-48b8-8257-b670e1709848">
+
+<img width="216" alt="Screenshot_20240524-111552" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/4eb70eba-bb07-40a2-8c22-6492b718834f">
 
 Šis langas - "Google maps" žemėlapis, kuriuo galima naudotis beveik taip pat, kaip ir populiariąją "Google Maps" programa, tačiau skirtumas toks, jog mūsų aplikacija pritaikyta ne navigacijai, o vietovių atsiliepimams ir įvertinimams rašyti, paliekant ant žemėlapio "smeigtuką".
+
 <img width="216" alt="Screenshot_20240524-111606" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/ba0c25a8-d6f3-4ef8-8094-31956ab41a42">
+
 Pakartotinai spaudžiant ant naujo smeigtuko atsiras langas, kuriame galima palikti komentarą. Šie smeigtukai ir bus naudojimai susieti specifiniai vietovei su vartotojo komentaru.
 ![Screenshot_20240524-111615](https://github.com/GedasUps/Agurkeliai/assets/83981291/04062eb8-5f35-4733-b471-e9d92e269bd0) 
 
