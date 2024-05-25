@@ -109,9 +109,12 @@ td
 
 Žingsnis | Veiksmas | Rezultatas | Nuotrauka
 -- | -- | -- | --
-1 | Paspaudžiame ant   paieškos lango | Įsijungia   paieškos funkcija | ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/cd9e0e2b-05e6-4fe2-bbc2-8f8e8c12576c)
-2 | Įrašome neteisingą   miesto pavadinimą | - |  
-3 | Randame reikiamą   miestą | Surandamas   miestas su panašiu pavadinimu |  
+1 | Paspaudžiame ant   paieškos lango | Įsijungia   paieškos funkcija |![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/0c0e41e2-d58a-4272-a24b-cd8429037840)
+
+2 | Įrašome neteisingą   miesto pavadinimą | - | ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/a9720144-b093-4f9c-88d1-28e582f261b1)
+
+3 | Randame reikiamą   miestą | Surandamas   miestas su panašiu pavadinimu |![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/dd3e2ddc-69be-4710-bd8e-13a275b60b6c)
+ 
 
 
 
