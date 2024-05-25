@@ -98,6 +98,8 @@ td
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	white-space:normal;}
+.xl67
+	{border:.5pt solid windowtext;}
 -->
 </style>
 </head>
@@ -105,11 +107,11 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Žingsnis | Veiksmas | Rezultatas
--- | -- | --
-1 | Paspaudžiame ant   paieškos lango | Įsijungia   paieškos funkcija
-2 | Įrašome neteisingą   miesto pavadinimą | -
-3 | Randame reikiamą   miestą | Surandamas   miestas su panašiu pavadinimu
+Žingsnis | Veiksmas | Rezultatas | Nuotrauka
+-- | -- | -- | --
+1 | Paspaudžiame ant   paieškos lango | Įsijungia   paieškos funkcija | ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/cd9e0e2b-05e6-4fe2-bbc2-8f8e8c12576c)
+2 | Įrašome neteisingą   miesto pavadinimą | - |  
+3 | Randame reikiamą   miestą | Surandamas   miestas su panašiu pavadinimu |  
 
 
 
