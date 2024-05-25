@@ -34,6 +34,6 @@ Taipogi visus savo sukurtus komentarus / smeigtukus vartotojas gali pamatyti "p
 
 <img width="216" alt="Screenshot_20240524-113139" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/36fbebff-2778-4834-b91b-ebfbd62ba5e5">
 
-Jeigu vartotojas nuspręstu pamatyti visų aktualių smeigtukų sąrašą t.y. visi smeigtukai sukurti per pastarasis 24 val., tai galėtų padaryti nuėjęs į "reviews" sekcija/langą. Jame jis turėtų išvysti tokią pat informaciją, kaip ir "profile" lange apie smeigtukus.Deja ši sekcija iki šiol nėra išbaigta.
+Jeigu vartotojas nuspręstu pamatyti visų aktualių smeigtukų sąrašą t.y. visi smeigtukai sukurti per pastarasis 24 val., tai galėtų padaryti nuėjęs į "reviews" sekcija/langą. Jame vartotojas turėtų išvysti tokią pat informaciją, kaip ir "profile" lange apie smeigtukus, tačiau smeigtukai bus pateikiami sukurti visų programos vartotojų per paskutiniais 24val.
 
 <img width="216" alt="share_3443476165938184788" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/7f1459d1-4144-4df1-b34e-08b24bd61266">
