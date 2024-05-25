@@ -47,13 +47,10 @@ xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
 <head>
-
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<link id=Main-File rel=Main-File href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
@@ -100,26 +97,23 @@ td
 	white-space:normal;}
 .xl67
 	{border:.5pt solid windowtext;}
+img
+	{width: 200px;
+	height: 200px;
+	object-fit: cover;}
 -->
 </style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">
 
-
 Žingsnis | Veiksmas | Rezultatas | Nuotrauka
 -- | -- | -- | --
-1 | Paspaudžiame ant   paieškos lango | Įsijungia   paieškos funkcija |![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/0c0e41e2-d58a-4272-a24b-cd8429037840)
-
-2 | Įrašome neteisingą   miesto pavadinimą | - | ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/a9720144-b093-4f9c-88d1-28e582f261b1)
-
-3 | Randame reikiamą   miestą | Surandamas   miestas su panašiu pavadinimu |![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/dd3e2ddc-69be-4710-bd8e-13a275b60b6c)
- 
-
-
+1 | Paspaudžiame ant paieškos lango | Įsijungia paieškos funkcija | ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/0c0e41e2-d58a-4272-a24b-cd8429037840)
+2 | Įrašome neteisingą miesto pavadinimą | - | ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/a9720144-b093-4f9c-88d1-28e582f261b1)
+3 | Randame reikiamą miestą | Surandamas miestas su panašiu pavadinimu | ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/dd3e2ddc-69be-4710-bd8e-13a275b60b6c)
 
 </body>
-
 </html>
 
 
