@@ -54,14 +54,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-x\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]-->
 <style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
@@ -77,7 +69,9 @@ col
 br
 	{mso-data-placement:same-cell;}
 td
-	{padding:0px;
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
 	mso-ignore:padding;
 	color:black;
 	font-size:11.0pt;
@@ -95,11 +89,11 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{text-align:center;
 	vertical-align:middle;
 	border:.5pt solid windowtext;}
-.xl64
+.xl66
 	{text-align:center;
 	vertical-align:middle;
 	border:.5pt solid windowtext;
@@ -111,19 +105,11 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Žingsnis | Veiksmas | Rezultatas | Nuotrauka
--- | -- | -- | --
-1 | Paspaudžiame ant   paieškos lango | Įsijungia   paieškos funkcija |   |   |   |   |   |   |   |   |  
-  |  
-  |  
- 
-  |  
- 
-2 | Įrašome neteisingą   miesto pavadinimą | - |  
-3 | Randame reikiamą   miestą | Surandamas   miestas su panašiu pavadinimu |   |   |   |   |   |  
- 
-  |   |  
- 
+Žingsnis | Veiksmas | Rezultatas
+-- | -- | --
+1 | Paspaudžiame ant   paieškos lango | Įsijungia   paieškos funkcija
+2 | Įrašome neteisingą   miesto pavadinimą | -
+3 | Randame reikiamą   miestą | Surandamas   miestas su panašiu pavadinimu
 
 
 
