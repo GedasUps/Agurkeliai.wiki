@@ -116,7 +116,76 @@ img
 </body>
 </html>
 
+"Smeigtuko" atsiradimo testavimas
+<head>
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl66
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{border:.5pt solid windowtext;}
+img
+	{width: 200px;
+	height: 200px;
+	object-fit: cover;}
+-->
+</style>
+</head>
 
+<body link="#0563C1" vlink="#954F72">
+
+Žingsnis | Veiksmas | Rezultatas | Nuotrauka
+-- | -- | -- | --
+1 | Sukuriame smeigtuką už 2km | Smeigtukas atsiranda žemėlapyje| ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/b4af5c05-2ceb-4d6e-8126-003f03674800)
+2 | Sukuriame smeigtuką už 30km | Smeigtukas atsiranda žemėlapyje | ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/71b0d30f-0a5e-43eb-94a4-ac84f5af30a0)
+3 | Perkrauname programą | Lieka tik aktualūs smeigtukai (<20 km)| ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/f3d94f75-784e-44d6-955e-848d1f40878f)
+
+</body>
+</html>
 ### Architektūra
 
 
