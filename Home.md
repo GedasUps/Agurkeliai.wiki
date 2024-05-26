@@ -8,6 +8,19 @@ KTU informatikos inžinerijos studentai:
 ### Techninė užduotis
 Sukurti mobiliąją aplikaciją, kuri naudotojui suteiktų galimybę realiu laiku matyti svarbiausius įvykius žemėlapyje. Šios programėlės naudotojai gali perspėti kitus naudotojus apie įvairiausius įvykius, įvertinti / parašyti nuomonę apie aplankytas vietoves lankytinus objektus ir kt. Kiekvienas vartotojas turi savo profilio langą, kuriame saugoma jo informacija (vardas, pavardė ir tel. nr.) bei jo parašyti įrašai. Naudodami implementuotą "smeigtuko" funkciją vartotojai gali palikti atsiliepimus, kurie atsidurs jo profilyje, o aktualiausia informacija - atsiliepimų lange. 
 
+### Architektūra
+
+Programos funkcionavimas susideda iš 3 pagrindinių komponenčių - programos langų. Kekvienas programos langas atsakingas už skirtingas funkcijas, visų jų funkcijos ir paskirtis išvardytos žemiau
+* "Map" - žemėlapio langas
+* "Review" - žemėlapio smeigtukų informacijos langas. Šiame darbiniame lange vartotojas gali pamatyti visus per pastarąsias 24val. sukurtus žemėlapio smeigtukus.
+* "Profile" - asmeninio profilio langas. Šiame lange saugomi vartojo kontaktiniai duomenys bei jo nuotrauka. Vartotojas pasikeitus šiems duomenims visada turi galimybę juos atnaujinti. Taip pat vartotojas šiame lange gali matyti visus( per visą programos gyvavimo laiką) sukurtus žemėlapio smeigtukus.
+
+Kaip jau buvo galima suprasti šie langai tarpusavyje yra susije. Ši sąsaja pavaizduota paveikliuke žemiau
+<img width="431" alt="image" src="https://github.com/GedasUps/Agurkeliai/assets/83981291/f7634b79-32d3-4105-8c53-1fb3d723f00e">
+
+Iš aukščiau pateiktos schemos galime suprati, jog atsiliepimai tiek "profile" tiek "review" lange užkraunami iš tos pačios duomenų bazės. Šioje duomenų bazėje saugoma informacija apie vartotojo sukurtus žemėlapio smeigtukus. Reiktu atkreipti dėmėsi, jog duomenų bazėje informacija apie pati vartotoją nėra saugoma, tam naudojama specialus "SharedPreferences" objektas([plačiau apie "SharedPreferences"](https://developer.android.com/training/data-storage/shared-preferences) ), kuris prieinamas visuose programos languose.
+
+
 
 ### Naudotojo dokumentacija
 Programa veikia gana intuityviai, pagrinde visi veiksmai atliekami žemėlapio - "Map" lange. Būtent šis langas ir yra atidaromas iš kart paleidus programą.
