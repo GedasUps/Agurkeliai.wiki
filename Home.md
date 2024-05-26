@@ -25,6 +25,14 @@ Pats programos pagrindas yra MainActivity.java klasėje, OnCreate funkcijoje:
 
 Būtent čia įvykdomos visos pagrindinės programos funkcijos. Kaip matome kodo fragmente, šioje funkcijoje yra palaikomas duomenų bazės veikimas ir apatinės naršymo juostos implementacija, kuri paleidžia pagrindius šios programos langos bei funkcijas ('Map', 'Reviews', 'Profile').
 
+Apačioje pateikiamas pagrindinę 'smeigtuko' funkciją realizuojantis 'MapFragment' metodas:
+![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/4e0774d4-9319-4041-850e-87a0d53ad312)
+Pažymėjus tam tikrą lokaciją, gaunamas x ir y ašys (longtitude ir latitude). Turint šias dvi reikšmes, galime padėti smeigtuką į reikiamą vietą ir jį valdyti (po tam tikro laiko ištrinti, reguliuoti jo matomumą ir kt.)
+
+Profilio lange, paleidus duombazę bei kitas reikiamas funkcijas, naudotojo duomenys programuojami kaip įprastas objektas:
+![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/2aa8b381-34a9-4e85-8977-0723b57c15f6)
+Reikiamame lange įvedus duomenis programa juos perskaito ir priskiria tam tikriems kintamiesiems. Po to objektas saugomas duomenų bazėje, ko pasekoje, duomenys neišnyksta.
+
 
 ### Naudotojo dokumentacija
 Programa veikia gana intuityviai, pagrinde visi veiksmai atliekami žemėlapio - "Map" lange. Būtent šis langas ir yra atidaromas iš kart paleidus programą.
