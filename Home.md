@@ -23,9 +23,9 @@ Iš aukščiau pateiktos schemos galime suprati, jog atsiliepimai tiek "profile"
 Pats programos pagrindas yra MainActivity.java klasėje, OnCreate funkcijoje:
 ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/032fbe61-dee8-426a-a6a5-c66b6f618884)
 
-Būtent čia įvykdomos visos pagrindinės programos funkcijos. Kaip matome kodo fragmente, šioje funkcijoje yra palaikomas duomenų bazės veikimas ir apatinės naršymo juostos implementacija, kuri paleidžia pagrindius šios programos langos bei funkcijas ('Map', 'Reviews', 'Profile').
+Būtent čia įvykdomos visos pagrindinės programos funkcijos. Kaip matome kodo fragmente, šioje funkcijoje yra palaikomas duomenų bazės veikimas ir apatinės naršymo juostos implementacija, kuri paleidžia pagrindius šios programos langus bei jų funkcijas ("Map", "Reviews", "Profile").
 
-Apačioje pateikiamas pagrindinę 'smeigtuko' funkciją realizuojantis 'MapFragment' metodas:
+Apačioje pateikiamas pagrindinę "smeigtuko" funkciją realizuojantis "MapFragment" klasės metodas:
 ![image](https://github.com/GedasUps/Agurkeliai/assets/160856666/4e0774d4-9319-4041-850e-87a0d53ad312)
 Pažymėjus tam tikrą lokaciją, gaunamas x ir y ašys (longtitude ir latitude). Turint šias dvi reikšmes, galime padėti smeigtuką į reikiamą vietą ir jį valdyti (po tam tikro laiko ištrinti, reguliuoti jo matomumą ir kt.)
 
