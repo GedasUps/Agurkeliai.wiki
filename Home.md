@@ -20,6 +20,32 @@ Kaip jau buvo galima suprasti šie langai tarpusavyje yra susije. Ši sąsaja pa
 
 Iš aukščiau pateiktos schemos galime suprati, jog atsiliepimai tiek "profile" tiek "review" lange užkraunami iš tos pačios duomenų bazės. Šioje duomenų bazėje saugoma informacija apie vartotojo sukurtus žemėlapio smeigtukus. Reiktu atkreipti dėmėsi, jog duomenų bazėje informacija apie pati vartotoją nėra saugoma, tam naudojama specialus "SharedPreferences" objektas([plačiau apie "SharedPreferences"](https://developer.android.com/training/data-storage/shared-preferences) ), kuris prieinamas visuose programos languose.
 
+Pats programos pagrindas yra MainActivity.java klasėje, OnCreate funkcijoje:
+` protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        binding = ActivityMainBinding.inflate(getLayoutInflater());
+        setContentView(binding.getRoot());
+        sp = getSharedPreferences("Login", MODE_PRIVATE);//puts
+        // mySql data base tried
+        myDb = new ConnectioHelper(MainActivity.this);
+        // Connect();
+        ed = sp.edit();// init local data storing
+        AndroidThreeTen.init(this);
+        // Initialize the map fragment
+        replaceFragment(new MapFragment());
+        binding.bottomNavigationView.setOnItemSelectedListener(item -> {
+            if (item.getItemId() == R.id.map) {
+                // Do nothing if already on map
+                replaceFragment(new MapFragment());
+            } else if (item.getItemId() == R.id.review) {
+                replaceFragment(new ReviewFragment());
+            } else if (item.getItemId() == R.id.profile) {
+                replaceFragment(new ProfileFragment());
+            }
+            return true;
+        });
+    }`
+Būtent čia įvykdomos visos pagrindinės programos funkcijos. Kaip matome kodo fragmente, šioje funkcijoje yra palaikomas duomenų bazės veikimas ir apatinės naršymo juostos implementacija, kuri paleidžia pagrindius šios programos langos bei funkcijas ('Map', 'Reviews', 'Profile').
 
 
 ### Naudotojo dokumentacija
